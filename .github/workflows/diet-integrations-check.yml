@@ -42,7 +42,7 @@ jobs:
           grep -q 'broccolidb_check_layering' toolsets.py
           grep -q '"/dietcode"' web/src/App.tsx
 
-      - uses: actions/setup-python@0b93645e9fea731c7a2a2aa6c358edd285328f92  # v5.3.0
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405  # v5.3.0
         with:
           python-version: "3.11"
 
